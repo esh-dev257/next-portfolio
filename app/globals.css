@@ -140,3 +140,9 @@ html {
   border: 2px solid #f8f8f2;
   box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.5);
 }
+
+/* Neon sign on the walk-in hero: mostly on, with two short drop-outs per cycle. */
+@keyframes neonFlicker {
+  0%, 18%, 22%, 61%, 63%, 100% { opacity: 1; }
+  20%, 62% { opacity: 0.35; }
+}

@@ -93,6 +93,30 @@ const mlProjects = [
   },
 ];
 
+// ─── Smaller projects (2-column grid under the MVP cards) ───
+const smallProjects: {
+  title: string;
+  description: string;
+  tags: string[];
+  demo?: string;
+  repo: string;
+}[] = [
+  {
+    title: "DSA Sorting Visualizer",
+    description:
+      "Interactive visualizer for Bubble, Selection, Insertion, Merge, and Quick Sort with adjustable animation speeds.",
+    tags: [],
+    repo: "https://github.com/esh-dev257/DSA-Algos-Sorting-Visualizer",
+  },
+  {
+    title: "MERN E-commerce",
+    description:
+      "Full-stack e-commerce platform with authentication, cart system, admin dashboard, and order management.",
+    tags: [],
+    repo: "https://github.com/esh-dev257/mern-e-commerce",
+  },
+];
+
 // ─── ML Carousel Component ───
 const MLCarousel: React.FC = () => {
   const [current, setCurrent] = useState(0);
@@ -499,51 +523,54 @@ const Projects: React.FC = () => {
           </div>
         </div>
 
-        {/* DSA */}
-        <div className="bg-[#201a28]/85 border-4 border-slate-600 p-6 shadow-pixel hover:border-retro-cyan transition-colors">
-          <h3 className="font-pixel text-lg text-retro-green mb-4">
-            DSA Sorting Visualizer
-          </h3>
-          <p className="font-retro text-xl text-gray-400 mb-6">
-            Interactive visualizer for Bubble, Selection, Insertion, Merge, and
-            Quick Sort with adjustable animation speeds.
-          </p>
-          <a
-            href="https://github.com/esh-dev257/DSA-Algos-Sorting-Visualizer"
-            target="_blank"
-            rel="noopener noreferrer"
+        {smallProjects.map((proj) => (
+          <div
+            key={proj.title}
+            className="bg-[#201a28]/85 border-4 border-slate-600 p-6 shadow-pixel hover:border-retro-cyan transition-colors flex flex-col"
           >
-            <RetroButton variant="primary">
-              <span className="flex items-center gap-2">
-                Repo{" "}
-                <i className="hn hn-github " style={{ fontSize: "14px" }}></i>
-              </span>
-            </RetroButton>
-          </a>
-        </div>
-
-        {/* MERN */}
-        <div className="bg-[#201a28]/85 border-4 border-slate-600 p-6 shadow-pixel hover:border-retro-cyan transition-colors">
-          <h3 className="font-pixel text-lg text-retro-green mb-4">
-            MERN E-commerce
-          </h3>
-          <p className="font-retro text-xl text-gray-400 mb-6">
-            Full-stack e-commerce platform with authentication, cart system,
-            admin dashboard, and order management.
-          </p>
-          <a
-            href="https://github.com/esh-dev257/mern-e-commerce"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <RetroButton variant="primary">
-              <span className="flex items-center gap-2">
-                Repo{" "}
-                <i className="hn hn-github " style={{ fontSize: "14px" }}></i>
-              </span>
-            </RetroButton>
-          </a>
-        </div>
+            <h3 className="font-pixel text-lg text-retro-green mb-4">
+              {proj.title}
+            </h3>
+            {proj.tags.length > 0 && (
+              <div className="flex flex-wrap gap-2 mb-4">
+                {proj.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-2 py-0.5 bg-slate-700 text-retro-cyan font-retro text-base border border-slate-500"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
+            <p className="font-retro text-xl text-gray-400 mb-6">
+              {proj.description}
+            </p>
+            <div className="flex flex-wrap gap-4 mt-auto">
+              {proj.demo && (
+                <a href={proj.demo} target="_blank" rel="noopener noreferrer">
+                  <RetroButton variant="cyan_bg">
+                    <span className="flex items-center gap-2">
+                      Demo{" "}
+                      <i
+                        className="hn hn-external-link "
+                        style={{ fontSize: "14px" }}
+                      ></i>
+                    </span>
+                  </RetroButton>
+                </a>
+              )}
+              <a href={proj.repo} target="_blank" rel="noopener noreferrer">
+                <RetroButton variant="primary">
+                  <span className="flex items-center gap-2">
+                    Repo{" "}
+                    <i className="hn hn-github " style={{ fontSize: "14px" }}></i>
+                  </span>
+                </RetroButton>
+              </a>
+            </div>
+          </div>
+        ))}
       </div>
 
       {/* ═══════════ AI / ML CAROUSEL ═══════════ */}
