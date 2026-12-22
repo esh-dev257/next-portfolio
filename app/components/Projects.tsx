@@ -93,7 +93,7 @@ const mlProjects = [
   },
 ];
 
-// ─── Smaller projects (2-column grid under the MVP cards), newest first ───
+// ─── Smaller projects (2-column grid under the MVP cards) ───
 const smallProjects: {
   title: string;
   description: string;
@@ -101,37 +101,6 @@ const smallProjects: {
   demo?: string;
   repo: string;
 }[] = [
-  {
-    title: "TwinMind Live Suggestions",
-    description:
-      "Listens to live mic audio, transcribes it in ~30-second chunks with Whisper, and keeps surfacing three timely suggestions: answers, sharper questions and fact-checks.",
-    tags: ["Next.js", "TypeScript", "Zustand", "Groq"],
-    demo: "https://live-suggestion-phi.vercel.app",
-    repo: "https://github.com/esh-dev257/live-suggestion",
-  },
-  {
-    title: "AI Doc & Media Q&A",
-    description:
-      "Upload PDFs, audio or video and ask questions about them: text is extracted (Whisper for media), embedded for semantic search and answered with streaming LLM responses. Docker, CI and 97% backend test coverage.",
-    tags: ["FastAPI", "MongoDB", "OpenAI", "React", "Docker"],
-    repo: "https://github.com/esh-dev257/AI-doc-qna",
-  },
-  {
-    title: "Nomichi Trip Desk",
-    description:
-      "CRM for a group-travel company: public trip enquiries, a lead pipeline with notes and call logs, trip management, and one-click AI WhatsApp follow-ups.",
-    tags: ["Next.js", "Supabase", "Tailwind", "Gemini"],
-    demo: "https://nomichi-seven.vercel.app",
-    repo: "https://github.com/esh-dev257/nomichi",
-  },
-  {
-    title: "TaskFlow Team Manager",
-    description:
-      "Team task manager with JWT auth in httpOnly cookies, role-based access, drag-and-drop Kanban boards and a live dashboard that flags overdue tasks.",
-    tags: ["React", "TypeScript", "Express", "MongoDB"],
-    demo: "https://task-manage-one-sigma.vercel.app",
-    repo: "https://github.com/esh-dev257/task-manage",
-  },
   {
     title: "DSA Sorting Visualizer",
     description:
