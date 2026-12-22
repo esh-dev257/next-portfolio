@@ -4,6 +4,21 @@ import SectionHeader from "./SectionHeader";
 
 const experiences: ExperienceType[] = [
   {
+    company: "HeyLevo",
+    role: "Software Development Engineer",
+    duration: "Aug 2026 - Present",
+    color: "border-retro-pink",
+    description: [
+      "AI website builder (Studio v3): built persistent chat history per site and user with resume, share-to-workspace and copy-link, plus a guided first-run tour, file attachments and voice dictation in prompts.",
+      "Onboarding: built an editable drag-and-drop page outline before site generation, and custom-domain connection with DNS-label validation.",
+      "Media library: designed a Google Drive-style asset manager with nested folders, marquee selection, drag-and-drop moves and URL-based folder routing.",
+      "Analytics & email: migrated insights charts to a visx chart library with a world-map geo widget; built campaign draft autosave, templates and audience segments from campaign metrics.",
+      "Event booking: built a feature-flagged multi-ticket registration flow with per-attendee forms and automatic coupon suggestions; fixed race conditions in payment and OTP entry.",
+      "Platform: added a Linear-style command palette, URL-persisted filters and WCAG AA accessibility fixes across a Next.js 16 / Turborepo monorepo.",
+    ],
+    link: "https://heylevo.com",
+  },
+  {
     company: "Vizuara AI",
     role: "Full Stack Developer Intern",
     duration: "Sept 2025 - Jan 2026",

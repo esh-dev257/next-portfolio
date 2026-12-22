@@ -1,5 +1,5 @@
 import React from 'react';
-import Hero from './components/Hero';
+import WalkInHero from './components/WalkInHero';
 import Experience from './components/Experience';
 import RecentWork from './components/RecentWork';
 import Achievements from './components/Achievements';
@@ -13,7 +13,7 @@ import ScrollReveal from './components/ScrollReveal';
 
 function App() {
   return (
-    <div className="min-h-screen overflow-x-hidden selection:bg-retro-pink selection:text-white">
+    <div className="min-h-screen overflow-x-clip selection:bg-retro-pink selection:text-white">
       {/* Pixelated Background */}
       <div className="pixel-bg" />
 
@@ -24,7 +24,7 @@ function App() {
         <Navbar />
 
         <main className="pt-16">
-          <Hero />
+          <WalkInHero />
 
           <ScrollReveal>
             <Experience />
